@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Espere! Oferta Especial - Sistema 2K</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800;900&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- CSS Link with absolute reference trick fallback relative -->
+    <link rel="stylesheet" href="../style.css">
+    
+    <style>
+        .urgency-badge {
+            background: #ef4444;
+            color: #fff;
+            display: inline-block;
+            padding: 8px 16px;
+            border-radius: 50px;
+            font-family: var(--font-heading);
+            font-weight: 800;
+            text-transform: uppercase;
+            font-size: 14px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 15px rgba(239, 68, 68, 0.4);
+            animation: pulseGlow 2s infinite alternate;
+        }
+        .offer-benefits-list {
+            text-align: left;
+            margin: 30px auto;
+            max-width: 400px;
+            list-style: none;
+        }
+        .offer-benefits-list li {
+            margin-bottom: 12px;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 17px;
+        }
+        .offer-benefits-list li svg {
+            color: var(--green);
+            flex-shrink: 0;
+        }
+    </style>
+
+    <!-- Utmify Tracking -->
+    <script
+      src="https://cdn.utmify.com.br/scripts/utms/latest.js"
+      data-utmify-prevent-xcod-sck
+      data-utmify-prevent-subids
+      async
+      defer
+    ></script>
+</head>
+<body>
+    <!-- Top banner urgency red -->
+    <div class="top-banner" style="background:#ef4444; color:#fff;">
+        <p>⚠️ SEU ACESSO COM 50% DE DESCONTO EXPIRA EM <span class="timer-box" id="min">15</span>:<span class="timer-box" id="sec">00</span></p>
+    </div>
+
+    <!-- Hero Section -->
+    <header class="hero section reveal">
+        <!-- Glow vermelho urgência -->
+        <div class="glow-bg" style="background: radial-gradient(circle, rgba(239,68,68,0.15) 0%, transparent 60%);"></div>
+        <div class="container text-center">
+            
+            <span class="urgency-badge">NÃO FECHE ESSA PÁGINA</span>
+            
+            <h1 class="hero-title">🎁 Oferta de Última Chance – <span class="text-highlight-yellow">50% OFF</span></h1>
+            
+            <p class="hero-subtitle mb-5">Você quase saiu… então liberamos algo exclusivo! <strong>O mesmo produto pela metade do preço da oferta original.</strong></p>
+            
+            <div class="glass-panel" style="max-width: 600px; margin: 0 auto; padding: 40px 20px; border-color: rgba(239,68,68,0.3);">
+                
+                <p style="font-size: 17px; color: var(--text-muted); margin-bottom: 20px; text-align: left; line-height: 1.6;">
+                    Sim, é isso mesmo. Você sabe quanto custa o valor original.<br><br>
+                    <strong>Agora você pode garantir seu acesso por apenas 50% do preço.</strong> Essa é uma oferta única, exclusiva, que não estará disponível novamente.<br><br>
+                    Se você recusar aqui, o preço volta ao normal.
+                </p>
+
+                <ul class="offer-benefits-list">
+                    <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"></path></svg> Acesso imediato ao Hub</li>
+                    <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"></path></svg> Todos os mesmos bônus</li>
+                    <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"></path></svg> Mesma qualidade de entrega</li>
+                    <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"></path></svg> Tudo rigorosamente igual da oferta original</li>
+                    <li style="color:#FFDE00; margin-top:20px; border-top: 1px solid rgba(255,255,255,0.1); padding-top:20px;">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" style="color:#FFDE00"><path d="M20 6 9 17l-5-5"></path></svg> Diferença: Preço reduzido pela metade!
+                    </li>
+                </ul>
+
+                <div class="pricing-price-box mt-5">
+                    <p class="original-price" style="font-size:16px;">Metade do Preço Original:</p>
+                    <p class="current-price" style="font-size:65px;">R$9,90</p>
+                    <p class="price-note">Apenas hoje. Pagamento único.</p>
+                </div>
+
+                <a href="https://ggcheckout.app/checkout/v2/2AKWi0yHqs6nHjI5nDAr" class="btn-primary glow-button btn-purchase shimmer-effect block mt-5" style="background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%); box-shadow: 0 4px 15px rgba(239, 68, 68, 0.5); text-transform: uppercase;">
+                    🔒 Garantir Agora por 50% do Preço
+                </a>
+                
+                <img src="../selo-garantia-gold-D9irgRg0.png" alt="Selo de Garantia" class="guarantee-seal float-anim" style="width: 150px; margin: 30px auto 0;" loading="lazy">
+                
+            </div>
+            
+        </div>
+    </header>
+
+    <footer class="footer">
+        <p>Sistema2K &middot; Oferta Especial de Resgate &middot; Uso Estritamente Interno</p>
+    </footer>
+
+    <!-- Usa o mesmo painel JS mas como está na subpasta "ofertaespecial", não vai gerar o loop -->
+    <script src="../script.js" defer></script>
+</body>
+</html>
